@@ -1,0 +1,27 @@
+# Dependencies & build output
+node_modules
+dist
+coverage
+*.tsbuildinfo
+
+# Environment - never commit API keys
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+.idea
+.vscode
+*.swp
+
+# Local AI-assistant config
+.claude
+
+# Bounti's own product screenshots - visual reference only, not for redistribution
+docs/reference
+
+# Private interview prep notes
+docs/PRESENTATION_NOTES.md
